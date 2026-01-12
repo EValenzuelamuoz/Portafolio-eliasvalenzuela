@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function Home() {
   return (
     <div className="container">
@@ -101,9 +103,9 @@ function Home() {
                   Agenda de horas sin solaparse, vista cliente y panel para el
                   dueño donde ve todas las reservas del día.
                 </p>
-                <a href="/demo-reservas" className="btn btn-primary mt-auto">
-                  Ver demo
-                </a>
+                <Link to="/demo-reservas" className="btn btn-primary mt-auto">
+                    Ver demo
+                </Link>
               </div>
             </div>
           </div>
@@ -117,9 +119,9 @@ function Home() {
                 Ideal para talleres mecánicos, servicio técnico de celulares,
                 computadoras, consolas y electrónica en general.
             </p>
-              <a href="/demo-Talleres" className="btn btn-primary mt-auto">
-                  Ver demo
-                </a>
+              <Link to="/demo-talleres" className="btn btn-primary mt-auto">
+                Ver demo
+                </Link>
             </div>
         </div>
         </div>
@@ -133,9 +135,9 @@ function Home() {
                   Catálogo de productos con carrito de compras. Pensado para
                   mostrar cómo sería una tienda lista para vender.
                 </p>
-                <a href="/demo-ecommerce" className="btn btn-primary mt-auto">
-                  Ver demo
-                </a>
+                <Link to="/demo-ecommerce" className="btn btn-primary mt-auto">
+                Ver demo
+                </Link>
               </div>
             </div>
           </div>

@@ -1,0 +1,338 @@
+/* --------- Reset suave y base --------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f3f4f6; /* gris clarito */
+  color: #111827; /* gris oscuro */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+main {
+  min-height: 72vh;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* --------- Navbar --------- */
+
+.navbar {
+  background: linear-gradient(90deg, #020617, #0f172a);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.35);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.nav-link {
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.nav-link.active {
+  opacity: 1;
+}
+
+.navbar .btn {
+  border-radius: 999px;
+}
+
+/* --------- Tarjetas y layout general --------- */
+
+.card {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+}
+
+.card-body {
+  padding: 1.1rem 1.25rem;
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+/* Hero de inicio (Home) */
+.page-hero,
+section.row.align-items-center.my-5 {
+  /* por si usas ambas clases en distintos momentos */
+}
+
+section.row.align-items-center.my-5 h1,
+.page-hero h1 {
+  letter-spacing: 0.01em;
+}
+
+section.row.align-items-center.my-5 p.lead,
+.page-hero p {
+  color: #4b5563;
+}
+
+/* --------- Botones --------- */
+
+.btn {
+  border-radius: 999px;
+  font-weight: 500;
+  padding: 0.45rem 1.2rem;
+}
+
+/* Principal: negro azulado */
+.btn-primary {
+  background-color: #111827;
+  border-color: #111827;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #020617;
+  border-color: #020617;
+}
+
+/* Éxito: verde */
+.btn-success {
+  background-color: #16a34a;
+  border-color: #16a34a;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+  background-color: #15803d;
+  border-color: #15803d;
+}
+
+/* Outline */
+.btn-outline-secondary {
+  border-radius: 999px;
+}
+
+/* Botones pequeños */
+.btn-sm {
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+}
+
+/* --------- Badges --------- */
+
+.badge {
+  border-radius: 999px;
+  font-weight: 500;
+  padding: 0.35em 0.75em;
+}
+
+/* --------- Tablas --------- */
+
+.table {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+}
+
+.table thead th {
+  border-bottom-width: 1px;
+  border-color: #e5e7eb;
+  color: #6b7280;
+}
+
+.table tbody tr {
+  vertical-align: middle;
+}
+
+/* --------- List group (carrito, etc.) --------- */
+
+.list-group-item {
+  border: none;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.list-group-item:last-child {
+  border-bottom: none;
+}
+
+/* --------- Formularios --------- */
+
+.form-control,
+.form-select,
+.input-group-text {
+  border-radius: 0.75rem;
+  border-color: #d1d5db;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #111827;
+  box-shadow: 0 0 0 0.15rem rgba(15, 23, 42, 0.15);
+}
+
+.input-group-text {
+  background-color: #f9fafb;
+  font-weight: 500;
+}
+
+/* --------- Reservas (agenda tipo Calendly) --------- */
+
+.booking-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.booking-step {
+  display: flex;
+  align-items: center;
+}
+
+.booking-step-number {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #e5e7eb;
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0.5rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.booking-step-number.active {
+  background-color: #111827;
+  color: #ffffff;
+}
+
+.booking-step-label {
+  color: #6b7280;
+}
+
+.booking-step-label.active {
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Días scroll */
+.days-scroll {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.35rem;
+  margin-bottom: 0.25rem;
+}
+
+.days-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.days-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.days-scroll::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 999px;
+}
+
+.day-pill {
+  min-width: 70px;
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  border-width: 1px;
+  text-align: center;
+}
+
+.day-pill .small {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.day-pill .fw-bold {
+  font-size: 1rem;
+}
+
+/* Horas */
+.slot-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.slot-pill {
+  border-radius: 999px;
+  padding: 0.35rem 0.95rem;
+  font-size: 0.85rem;
+  border-width: 1px;
+}
+
+/* --------- Talleres / órdenes --------- */
+
+.table td small.text-muted {
+  font-size: 0.75rem;
+}
+
+/* La columna con select de estado se ve más ordenada */
+.table td .form-select-sm {
+  font-size: 0.8rem;
+}
+
+/* --------- E-commerce --------- */
+
+.badge.bg-primary {
+  background-color: #0f172a !important;
+}
+
+/* Caja del carrito/checkout un poco más compacta */
+.col-lg-4 .card-body {
+  padding: 1rem 1.1rem;
+}
+
+/* Total más destacado */
+.fs-5 {
+  letter-spacing: 0.01em;
+}
+
+/* --------- Footer --------- */
+
+footer {
+  background-color: transparent;
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+/* --------- Responsivo pequeño --------- */
+
+@media (max-width: 576px) {
+  main {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  .card-body {
+    padding: 1rem;
+  }
+
+  .booking-steps {
+    gap: 1rem;
+  }
+
+  .days-scroll {
+    gap: 0.4rem;
+  }
+}
